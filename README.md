@@ -89,7 +89,7 @@ Statuses:
 | `Title` | Single line text | Post headline (converted to bold) |
 | `Notes` | Long text | Post text shown under the image |
 | `Attachments` | Attachment | Post image (the first file is used) |
-| `Status` | Single select | `READY`, `PROCESSING`, `SENT`, `APPROVED`, `PUBLISHED`, `ERROR` |
+| `Status` | Single select | `READY`, `PROCESSING`, `PUBLISHED`, `ERROR` |
 | `Scheduled_At` | Date with time | When the post should be published |
 | `Published_At` | Date with time | Filled in automatically after publishing |
 
